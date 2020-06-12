@@ -6,6 +6,7 @@
   - [ ] Icon
   - [ ] Splashscreen
   - [ ] Sounds
+  - [ ] Sprites
 
 - **Levels**
   - [ ] **Basic:** stored as YAML or JSON files
