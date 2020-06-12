@@ -1,5 +1,5 @@
 - **Storage**
-  - [ ] Local DB: levels times, steps
+  - [x] Local DB: levels times, steps
   - [ ] API: Highscores, levels,
 
 - **Resources**
