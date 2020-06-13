@@ -1,13 +1,19 @@
 # Available Colors:
 
 - Walls:
-  - color (optional):
-    - brown
-    - gray
-    - black
-    - beige
-  - type (optional):
-    - round
+  - color:
+    - type: optional
+    - default: brown
+    - values:
+      - brown
+      - gray
+      - black
+      - beige
+  - type:
+    - type: optional
+    - default: null
+    - values:
+      - round
 
 - Crates:
   - color:
