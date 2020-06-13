@@ -1,7 +1,7 @@
 # Available Colors:
 
 - ### Walls:
-  - color:
+  - `color`:
     - **type**: _optional_
     - **default**: _brown_
     - **values**:
