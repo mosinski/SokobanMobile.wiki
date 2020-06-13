@@ -1,9 +1,13 @@
 # Available Colors:
 
 - Walls:
-  - brown
-  - silver
-  - black
+  - color (optional):
+    - brown
+    - gray
+    - black
+    - beige
+  - type (optional):
+    - round
 
 - Boxes:
   - brown
