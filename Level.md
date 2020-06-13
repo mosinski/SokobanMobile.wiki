@@ -20,11 +20,15 @@
   - blue
 
 - Ground:
-  - green
-  - grass
-  - brown
-  - sand
-  - gray
+  - color:
+    - type: optional
+    - default: green
+    - values:
+      - green
+      - grass
+      - brown
+      - sand
+      - gray
 
 - Finish:
   - brown
