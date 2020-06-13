@@ -2,9 +2,9 @@
 
 - Walls:
   - color:
-    - type: optional
-    - default: brown
-    - values:
+    - **type**: _optional_
+    - **default**: _brown_
+    - **values**:
       - brown
       - gray
       - black
