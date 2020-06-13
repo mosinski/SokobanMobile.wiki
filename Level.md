@@ -9,15 +9,19 @@
   - type (optional):
     - round
 
-- Boxes:
-  - brown
-  - silver
-  - black
-  - sand
-  - red
-  - purple
-  - gold
-  - blue
+- Crates:
+  - color:
+    - type: optional
+    - default: brown
+    - values:
+      - beige
+      - black
+      - blue
+      - brown
+      - gray
+      - purple
+      - red
+      - yellow
 
 - Ground:
   - color:
