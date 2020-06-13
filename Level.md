@@ -1,6 +1,6 @@
 # Available Colors:
 
-- Walls:
+- ### Walls:
   - color:
     - **type**: _optional_
     - **default**: _brown_
