@@ -5,10 +5,10 @@
     - **type**: _optional_
     - **default**: _brown_
     - **values**:
-      - brown
-      - gray
-      - black
-      - beige
+      - _brown_
+      - _gray_
+      - _black_
+      - _beige_
   - type:
     - type: optional
     - default: null
