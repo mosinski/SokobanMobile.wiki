@@ -24,11 +24,14 @@
     - type: optional
     - default: green
     - values:
-      - green
       - grass
-      - brown
+      - gravel_grass
+      - dirt
+      - gravel_dirt
       - sand
-      - gray
+      - gravel_sand
+      - concrete
+      - gravel_concrete
 
 - Finish:
   - brown
